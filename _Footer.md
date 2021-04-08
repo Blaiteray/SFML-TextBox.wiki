@@ -1,0 +1,1 @@
+You have to use `handleEvent` and `draw` functions inside specified places in order to create the text box perfectly.
